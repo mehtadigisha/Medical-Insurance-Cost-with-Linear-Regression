@@ -61,9 +61,12 @@ Then open the notebook and run all cells.
 
 The importance of each feature is calculated and the top features are shown in a bar chart.
 
-![Feature importance](images/feature_importance.png)
+![Feature importance]
+([images/output1.png](https://github.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression/blob/main/images/output1.png))
 
-*(Add your chart image to an `images/` folder.)*
+[images/Output 2](https://github.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression/blob/main/images/output6.png)
+
+[images/Output 2](https://github.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression/blob/main/images/output9.png)
 
 ## ✅ Results
 

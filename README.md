@@ -76,7 +76,7 @@ The importance of each feature is calculated and the top features are shown in a
 
 | Metric | Value |
 |---|---|
-| R² score (test set) | **0.8812595703345231** |
+| R² score (test set) | **88.13%** |
 | Intercept | -5325.881705253554 |
 
 The notebook also prints the model coefficients and builds a DataFrame comparing **actual vs predicted charges** so you can inspect the errors.

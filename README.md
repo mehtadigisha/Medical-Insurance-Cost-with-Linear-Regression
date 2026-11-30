@@ -1,64 +1,89 @@
-# Polynomial Regression on Medical Charges Dataset
+# 🏥 Medical Insurance Cost Prediction (Polynomial Regression)
 
-This repository contains a Python project that applies Polynomial Regression to predict medical charges based on various features such as age, BMI, number of children, and smoking status. The project leverages the `scikit-learn` library for model training and evaluation.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 
-## Table of Contents
+A machine learning project that predicts **individual medical insurance charges** from personal and health factors using **Polynomial Regression** (degree 2) built with `scikit-learn`.
 
-- [Project Overview](#project-overview)
-- [Dataset](#dataset)
-- [Installation](#installation)
-- [Model Training](#model-training)
-- [Feature Importance](#feature-importance)
-- [Results](#results)
+## 📑 Table of Contents
 
-## Project Overview
+- [Project Overview](#-project-overview)
+- [Dataset](#-dataset)
+- [Installation](#-installation)
+- [Methodology](#-methodology)
+- [Feature Importance](#-feature-importance)
+- [Results](#-results)
+- [Future Improvements](#-future-improvements)
 
-This project demonstrates the use of Polynomial Regression to model the relationship between features like age, BMI, number of children, and smoking status to predict medical charges. The model is evaluated using metrics such as R² score.
+## 🔍 Project Overview
 
-## Dataset
+Insurance costs depend on many factors, and the relationship is often not a straight line. A plain linear model can miss patterns such as the combined effect of age and BMI. This project uses **polynomial features** so a linear model can capture those non-linear relationships, then evaluates how well it predicts charges on unseen data.
 
-The dataset used in this project contains the following features:
+**Goal:** predict `charges` from `age`, `bmi`, `children` and `smoker`.
 
-- **age**: Age of the individual
-- **bmi**: Body Mass Index (BMI)
-- **children**: Number of children covered by health insurance
-- **smoker**: Smoking status (Yes/No)
-- **region**: The region where the individual resides
-- **charges**: The medical charges incurred by the individual
+## 📊 Dataset
 
-Note: The dataset should be in CSV format, and the project assumes the dataset is loaded into a pandas DataFrame named `df`.
+| Feature | Description |
+|---|---|
+| `age` | Age of the individual |
+| `bmi` | Body Mass Index |
+| `children` | Number of children covered by insurance |
+| `smoker` | Smoking status (yes/no) |
+| `region` | Residential region (dropped in this model) |
+| `sex` | Gender (dropped in this model) |
+| `charges` | Medical charges incurred (**target**) |
 
-## Installation
+> The dataset should be a CSV file loaded into a pandas DataFrame named `df`.
 
-To run this project, you need to have Python 3 installed along with the following libraries:
+## 📦 Installation
 
-- pandas
-- numpy
-- matplotlib
-- seaborn
-- scikit-learn
+```bash
+git clone https://github.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression.git
+cd Medical-Insurance-Cost-with-Linear-Regression
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+jupyter notebook
+```
 
-You can install the required packages using `pip`:
+Then open the notebook and run all cells.
 
-## Model Training
-  1. The model is trained using Polynomial Regression with a degree of 2. The following steps are performed:
-  2. Dropping unnecessary features such as sex and region.
-  3. Creating polynomial features from the remaining features.
-  4. Splitting the data into training and testing sets using an 80/20 split.
-  5. Training a LinearRegression model on the transformed features.
-  6. Evaluating the model using the R² score.
+## 🧪 Methodology
 
-## Feature Importance
-The importance of each feature is calculated and displayed. The features with the highest importance are plotted in a bar chart.
+1. Load the data and explore it
+2. Drop features that were not used (`sex`, `region`)
+3. Encode the `smoker` column as numeric
+4. Create **degree-2 polynomial features**
+5. Split into **80% training / 20% testing**
+6. Train a `LinearRegression` model on the transformed features
+7. Evaluate with the **R² score** and compare actual vs predicted values
 
-## Results
+## 📈 Feature Importance
 
-After training the model, the following outputs are generated:
+The importance of each feature is calculated and the top features are shown in a bar chart.
 
-1. **Intercept**: The intercept of the polynomial regression model.
-2. **Coefficients**: The coefficients of the polynomial regression model.
-3. **R² Score**: The R² score on the test set, which indicates the model's performance.
+![Feature importance](images/feature_importance.png)
 
-### Actual vs. Predicted Values
+*(Add your chart image to an `images/` folder.)*
 
-A DataFrame is created to compare the actual medical charges with the predicted charges for the test set. This comparison helps to visually assess the accuracy of the model's predictions.
+## ✅ Results
+
+| Metric | Value |
+|---|---|
+| R² score (test set) | **0.8812595703345231** |
+| Intercept | -5325.881705253554 |
+
+The notebook also prints the model coefficients and builds a DataFrame comparing **actual vs predicted charges** so you can inspect the errors.
+
+**Key takeaway:** [e.g. "Smoking status had the strongest effect on charges, followed by age and BMI."]
+
+## 🛣️ Future Improvements
+
+- [ ] Compare against Ridge, Lasso, Random Forest and XGBoost
+- [ ] Add MAE and RMSE alongside R²
+- [ ] Use cross-validation instead of a single train/test split
+- [ ] Try different polynomial degrees and check for overfitting
+- [ ] Deploy as a small **Streamlit** app where users enter details and see a predicted cost
+
+## 👩‍💻 Author
+
+**Digisha Mehta** · [GitHub](https://github.com/mehtadigisha) · [LinkedIn](https://www.linkedin.com/in/digishamehta10102003/)

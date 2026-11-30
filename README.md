@@ -61,11 +61,16 @@ Then open the notebook and run all cells.
 
 The importance of each feature is calculated and the top features are shown in a bar chart.
 
-https://github.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression/blob/main/images/output1.png
+### Output 1
+![Output 1](https://raw.githubusercontent.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression/main/images/output1.png)
 
-[images/Output 2](https://github.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression/blob/main/images/output6.png)
+### Output 2
+![Output 2](https://raw.githubusercontent.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression/main/images/output6.png)
 
-[images/Output 2](https://github.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression/blob/main/images/output9.png)
+### Output 3
+![Output 3](https://raw.githubusercontent.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression/main/images/output9.png)
+
+[Any many more...](https://github.com/mehtadigisha/Medical-Insurance-Cost-with-Linear-Regression/tree/main/images)
 
 ## ✅ Results
 
